@@ -24,6 +24,30 @@ body{
     /* centralizarse él mismo */
     align-self: center;
 }
+
+#body-container{
+    /* le digo el tamaño max del div body relacionado al tamaño de la pantalla */
+    max-width: 100%; 
+    /* centralizo el contenedor */
+    margin: 0 auto;
+    /*espacio entre elementos */
+    padding: 10px;
+    /* actvo el modo flex */
+    display: flex;
+    /* direccion en columna */
+    flex-direction: column;
+    /* le digo el tamaño minimo */
+    min-height: 100vh;
+
+}
+/* cambio el estilo de la imagen dentro del body container */
+#body-container img{
+    /* le digo el tamaño max de la imagen */
+    max-width: 100%;
+    /* le digo el tamaño (alto) de la imagen */
+    height: auto;
+}
+
 /* cabecera dentro del body */
 header{
     padding: 10px;
@@ -33,11 +57,36 @@ header{
 
 footer{
     margin-top:100px;
-    justify-self: ;
+    /* alinea al centro */
+    justify-content: center;
+    text-align: center;
     padding: 10px;
     background-color: #00000040;
+    align-items: center;
+    display: flex;
+
+}
+
+footer img {
+    width: 20%;
+    height: auto;
+    border-radius: 100%;
     
 }
+
+footer a:link{
+    /* le cambio el estilo a los enlaces de correo */
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+    color: #ff5959;
+    background-color: #00000040;
+    border-radius: 100px;
+    padding: 2rem;
+    text-decoration: underline whitesmoke;
+    
+}
+
+
 
 
 /* titulos */
@@ -57,11 +106,16 @@ h3, h4, h5, h6 {
 
 main{
     padding: 10px;
+    /* le digo que ocupe todo el espacio, el main empuja el foter */
+    flex: 1;
     /* cambia el radio del borde */
     border-radius: 10px;
     /* genero una capa oscura transparente en frente del background anterior solo oscurenciendolo  */
     background-color: #00000040  ;
 }
+
+
+
 
 /* dentro del id #card-navegacion, cambiar el enlace */
 #card-navegacion a:link {
@@ -87,10 +141,81 @@ main{
 
 }
 
-div.card-navegacion{
-    /* le digo el tamaño max de la carta */
-    max-width: 70%;
+#card-navegacion ul{
+    /* quito los puntos de la lista */
+    display: flex;
+    list-style-type: none;
+    justify-content: center;
+    flex-wrap: wrap;
+
+}
+#card-navegacion li{
+    background-color: #2d2330;
+    border-radius: 100px;
+    text-align: center;
+    font-size: 1.2rem;
+    margin: 2rem;
+    padding: 1rem 2rem;
+    box-shadow: 0px 0px 10px 5px #c4a80b79;
+}
+
+/* Listas principales dentro de organizadas y desorganizadas  */
+.main-list{
+    /*padding espacio dentro del contenedor */
+    padding: 20px 20px 20px 40px;
+    /* margen de la lista */
+    margin: 20px 0;
+    /*tamaño de la letra */
+    font-size: 1.2rem;
+    /* color de la letra */
+    color: #111;
 
 }
 
+/* Listas internas de géneros (dentro de la lista principal) */
+.main-list ul{
+    /* viñetas cuadradas */
+    list-style-type: square;
+    /* sangría izquierda */
+    padding-left: 30px;
+    /* separacion entre arriba y abajo */
+    margin: 10px 0;
+}
 
+.main-list ul li{
+    /* color del texto */
+    color: #111;    
+    /* cambia el peso de la fuente a bold (lo pone en negrita) */
+    font-weight: bold;
+}
+
+/* Imágenes de portada */
+.main-list img{
+    /* tamaño */
+    max-width: 100%;
+    /* redondea el borde */
+    border-radius: 10px;
+}
+
+/* Lo que cambia entre las dos páginas, por id */
+#animeList{
+    /* la viñeta de números decimales */
+    list-style-type: decimal;
+}
+
+#gameList{
+    /* le pone la viñeta de circulo */
+    list-style-type: circle;
+}
+
+.card {
+
+    /* le cambio el radio del borde */
+    border-radius: 10px;
+    /* le cambio el padding (espacio dentro del contenedor) */
+    box-shadow: 0px 0px 10px 5px #54219679;
+    /* genero una capa oscura transparente en frente del background anterior solo oscurenciendolo  */
+    background-color: #00000040  ;
+    padding: 20px;
+
+}
